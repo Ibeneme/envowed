@@ -1,0 +1,18 @@
+[package]
+name = "envowed"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Finds environment variables your code uses but .env.example never mentions. Never prints values."
+license = "MIT"
+authors = ["Ibeneme Ikenna"]
+repository = "https://github.com/Ibeneme/envowed"
+readme = "README.md"
+keywords = ["env", "dotenv", "cli", "lint", "ci"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+
+[profile.release]
+strip = true
+lto = true
