@@ -42,7 +42,7 @@ envowed --unused              # also fail on names the code never uses
 ### In GitHub Actions
 
 ```yaml
-- uses: actions/checkout@v4
+- uses: actions/checkout@v7
 - run: cargo install --locked --git https://github.com/Ibeneme/envowed
 - run: envowed
 ```
